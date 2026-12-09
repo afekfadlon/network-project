@@ -1,0 +1,5 @@
+# macOS folder metadata
+.DS_Store
+
+# Course-provided library (from Moodle) - keep it local, never commit it
+EthernetLab.h
